@@ -1,6 +1,9 @@
 # CHANGELOG
 
 ## Unreleased
+*None.*
+
+## 5.0.1-dev.3
 
 - Add `ImplyContentTypeInterceptor` as a default interceptor.
 - Add `Headers.multipartFormDataContentType` for headers usage.
